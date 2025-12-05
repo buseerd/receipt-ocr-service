@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+__pycache__/
+
+# Node
+frontend/node_modules/
+dist/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
